@@ -74,4 +74,9 @@ sklearn to demonstrate Information Retrieval using the Vector Space Model.
 
 ### Output:
 
+<img width="644" height="660" alt="image" src="https://github.com/user-attachments/assets/4f68f6e5-c258-48c4-a1e5-42ee04d99bb5" />
+
+<img width="665" height="713" alt="image" src="https://github.com/user-attachments/assets/b4b5f517-a0a4-48b7-b62c-16bb8b78a67a" />
+
+
 ### Result:
